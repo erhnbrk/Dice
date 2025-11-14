@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89cec423a93f455fb725a6bf68fdc580, type: 3}
+  m_Name: Specter
+  m_EditorClassIdentifier: 
+  unitName: Specter
+  sprite: {fileID: 21300000, guid: 67c81aea856014f1a978cc57d90eb022, type: 3}
+  prefab: {fileID: 3888106123791943941, guid: 481ac358b94ae2b408a9ba190cdf3ea0, type: 3}

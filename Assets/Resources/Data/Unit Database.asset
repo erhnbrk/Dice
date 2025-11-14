@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1936eca61f3a44afbd93be6a69218a9d, type: 3}
+  m_Name: Unit Database
+  m_EditorClassIdentifier: 
+  allPlayerUnits:
+  - {fileID: 11400000, guid: 1806eeadccefc7b479eb3e4cb3a9abb7, type: 2}
+  - {fileID: 11400000, guid: 9cda217a818e5da4ba8ea9d546db69f5, type: 2}
+  - {fileID: 11400000, guid: 3bd1d089fab39714daae4b83413396b5, type: 2}
+  - {fileID: 11400000, guid: e16e06248ced618409f2ae7b848485b9, type: 2}
+  allEnemyUnits:
+  - {fileID: 11400000, guid: 148c145cb88437e4fbec30c48b88f204, type: 2}
+  - {fileID: 11400000, guid: 8316e8e3c2e264794b339c4796820888, type: 2}
+  - {fileID: 11400000, guid: 2f5ca797f41314d45b6a04b3f6e2b7d0, type: 2}
+  - {fileID: 11400000, guid: 7d8c8a5bbbef044019bca9d1f437f88d, type: 2}
